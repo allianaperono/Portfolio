@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
+import ProjectDetail from "./components/ProjectDetail";
 
 export default function App() {
   const [theme, setTheme] = useState(localStorage.getItem("theme") || "light");
