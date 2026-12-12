@@ -11,7 +11,7 @@ export default function Contact() {
   const [errors, setErrors] = useState({})
   const [sent, setSent] = useState(false)
 
-  // update the field that was typed in
+
   function handleChange(e) {
     setForm({ ...form, [e.target.name]: e.target.value })
   }
