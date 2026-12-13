@@ -16,6 +16,7 @@ export default function Navbar({ theme, toggleTheme }) {
     <header className="fixed inset-x-0 top-[1.6vw] z-50 px-[4.5vw] max-sm:top-2 max-sm:px-[2vw]">
       <nav className="w-full rounded-3xl bg-plum px-[3vw] py-2 sm:rounded-full sm:py-[1.2vw]">
         <div className="flex items-center justify-between">
+          
           <button
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Open menu"
@@ -25,7 +26,7 @@ export default function Navbar({ theme, toggleTheme }) {
             {menuOpen ? '✕' : '☰'}
           </button>
 
-
+          
           <ul className="hidden flex-1 justify-center gap-[3vw] text-[clamp(0.8rem,3.3vw,4rem)] sm:flex">
             {links.map((link) => (
               <li key={link.id}>
@@ -42,6 +43,7 @@ export default function Navbar({ theme, toggleTheme }) {
             ))}
           </ul>
 
+          {/* dark mode switch  */}
           <button
             onClick={toggleTheme}
             aria-label="Toggle dark mode"
@@ -57,7 +59,7 @@ export default function Navbar({ theme, toggleTheme }) {
           </button>
         </div>
 
-
+        {/* mobile menu */}
         {menuOpen && (
           <ul className="mt-3 space-y-2 border-t border-white/30 pt-3 sm:hidden">
             {links.map((link) => (

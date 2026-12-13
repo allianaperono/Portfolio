@@ -43,25 +43,25 @@ export default function About() {
         </ul>
       </div>
 
-
+      {/* stamp */}
       <Crop
         src={stamp}
         box={BOX.stamp}
-        alt="Yanna"
+        alt="Portrait of Alliana"
         className="absolute left-[57.5%] top-[8%] w-[29%]"
       />
 
       <Crop
         src={flowers}
         box={BOX.flowers}
-        className="pointer-events-none absolute -left-[10%] -top-[13%] w-[17%]"
+        className="pointer-events-none absolute -left-[10%] -top-[13%] w-[17%] dark:brightness-[0.7] dark:saturate-[0.85] dark:hue-rotate-[-25deg]"
       />
       <Crop
         src={camera}
         box={BOX.camera}
-        className="pointer-events-none absolute -bottom-[7%] -left-[6%] w-[22%]"
+        className="pointer-events-none absolute -bottom-[7%] -left-[6%] w-[22%] dark:brightness-[0.6] dark:contrast-[1.05]"
       />
-      <h2 className="sticker absolute -bottom-[4%] -right-[2%] -rotate-[32deg] text-right text-[9.5cqw] uppercase text-bubblegum [--stroke:#3b1d4f]">
+      <h2 className="sticker absolute -bottom-[4%] -right-[2%] -rotate-[32deg] text-right text-[9.5cqw] uppercase text-bubblegum [--stroke:#3b1d4f] dark:text-[#d9b8ff] dark:[--stroke:#1b0d2e]">
         about
         <br />
         me
