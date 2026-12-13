@@ -40,7 +40,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="@container relative">
-      <h2 className="sticker text-[9cqw] text-[#f8b3b9] [--stroke:#4a2a5e] dark:text-[#d9b8ff] dark:[--stroke:#1b0d2e]">
+      <h2 className="sticker text-[12cqw] text-[#f8b3b9] [--stroke:#4a2a5e] dark:text-[#d9b8ff] dark:[--stroke:#1b0d2e]">
         Contacts
       </h2>
 

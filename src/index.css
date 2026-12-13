@@ -39,7 +39,6 @@ body {
 .sticker {
   font-family: var(--font-display);
   line-height: 1;
-  font-size: 7rem;
   -webkit-text-stroke: 0.2em var(--stroke, #6b0048);
   paint-order: stroke fill;
 }

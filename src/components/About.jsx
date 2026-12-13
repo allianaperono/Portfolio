@@ -61,7 +61,7 @@ export default function About() {
         box={BOX.camera}
         className="pointer-events-none absolute -bottom-[7%] -left-[6%] w-[22%] dark:brightness-[0.6] dark:contrast-[1.05]"
       />
-      <h2 className="sticker absolute -bottom-[4%] -right-[2%] -rotate-[32deg] text-right text-[9.5cqw] uppercase text-bubblegum [--stroke:#3b1d4f] dark:text-[#d9b8ff] dark:[--stroke:#1b0d2e]">
+      <h2 className="sticker absolute -bottom-[4%] -right-[2%] -rotate-[32deg] text-right text-[10cqw] uppercase text-bubblegum [--stroke:#3b1d4f] dark:text-[#d9b8ff] dark:[--stroke:#1b0d2e]">
         about
         <br />
         me
